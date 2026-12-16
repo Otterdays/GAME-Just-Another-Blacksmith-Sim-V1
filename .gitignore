@@ -1,0 +1,17 @@
+# Godot 4+
+.godot/
+/android/
+export.cfg
+export_presets.cfg
+*.translation
+
+# Mono / C#
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+*.swp
+*~

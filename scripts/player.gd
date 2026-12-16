@@ -20,7 +20,7 @@ func _physics_process(_delta):
 	velocity.y = -9.8
 	move_and_slide()
 
-func _process(delta):
+func _process(_delta):
 	if Input.is_action_just_pressed("interact"):
 		try_interact()
 
